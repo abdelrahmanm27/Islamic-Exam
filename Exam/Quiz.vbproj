@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{17E14480-FD80-49C9-8753-CBC218E9C14B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Exam.My.MyApplication</StartupObject>
+    <RootNamespace>Exam</RootNamespace>
+    <AssemblyName>Exam</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Exam.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>My Ico.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MainPage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainPage.Designer.vb">
+      <DependentUpon>MainPage.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Q1.Designer.vb">
+      <DependentUpon>Q1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q10.Designer.vb">
+      <DependentUpon>Q10.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q10.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q11.Designer.vb">
+      <DependentUpon>Q11.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q11.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q12.Designer.vb">
+      <DependentUpon>Q12.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q12.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q13.Designer.vb">
+      <DependentUpon>Q13.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q13.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q14.Designer.vb">
+      <DependentUpon>Q14.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q14.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q15.Designer.vb">
+      <DependentUpon>Q15.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q15.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q16.Designer.vb">
+      <DependentUpon>Q16.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q16.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q17.Designer.vb">
+      <DependentUpon>Q17.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q17.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q18.Designer.vb">
+      <DependentUpon>Q18.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q18.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q19.Designer.vb">
+      <DependentUpon>Q19.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q19.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q2.Designer.vb">
+      <DependentUpon>Q2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q20.Designer.vb">
+      <DependentUpon>Q20.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q20.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q3.Designer.vb">
+      <DependentUpon>Q3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q3.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q4.Designer.vb">
+      <DependentUpon>Q4.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q4.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q5.Designer.vb">
+      <DependentUpon>Q5.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q5.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q6.Designer.vb">
+      <DependentUpon>Q6.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q6.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q7.Designer.vb">
+      <DependentUpon>Q7.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q7.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q8.Designer.vb">
+      <DependentUpon>Q8.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q8.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Q9.Designer.vb">
+      <DependentUpon>Q9.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Q9.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Result.Designer.vb">
+      <DependentUpon>Result.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Result.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>MainPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainPage.resx">
+      <DependentUpon>MainPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q1.resx">
+      <DependentUpon>Q1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q10.resx">
+      <DependentUpon>Q10.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q11.resx">
+      <DependentUpon>Q11.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q12.resx">
+      <DependentUpon>Q12.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q13.resx">
+      <DependentUpon>Q13.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q14.resx">
+      <DependentUpon>Q14.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q15.resx">
+      <DependentUpon>Q15.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q16.resx">
+      <DependentUpon>Q16.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q17.resx">
+      <DependentUpon>Q17.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q18.resx">
+      <DependentUpon>Q18.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q19.resx">
+      <DependentUpon>Q19.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q2.resx">
+      <DependentUpon>Q2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q20.resx">
+      <DependentUpon>Q20.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q3.resx">
+      <DependentUpon>Q3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q4.resx">
+      <DependentUpon>Q4.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q5.resx">
+      <DependentUpon>Q5.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q6.resx">
+      <DependentUpon>Q6.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q7.resx">
+      <DependentUpon>Q7.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q8.resx">
+      <DependentUpon>Q8.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Q9.resx">
+      <DependentUpon>Q9.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Result.resx">
+      <DependentUpon>Result.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="My Ico.ico" />
+    <None Include="Resources\quiz-image.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
