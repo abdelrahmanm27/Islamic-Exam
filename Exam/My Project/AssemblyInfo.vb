@@ -8,11 +8,11 @@ Imports System.Runtime.InteropServices
 
 ' Review the values of the assembly attributes
 
-<Assembly: AssemblyTitle("Exam")> 
-<Assembly: AssemblyDescription("")> 
-<Assembly: AssemblyCompany("Microsoft")> 
-<Assembly: AssemblyProduct("Exam")> 
-<Assembly: AssemblyCopyright("Copyright © Microsoft 2021")> 
+<Assembly: AssemblyTitle("Islamic Quiz")>
+<Assembly: AssemblyDescription("")>
+<Assembly: AssemblyCompany("Dev Abdelrahman")>
+<Assembly: AssemblyProduct("Exam")>
+<Assembly: AssemblyCopyright("Copyright © Dev Abdelrahman 2022-2026")>
 <Assembly: AssemblyTrademark("")> 
 
 <Assembly: ComVisible(False)>
